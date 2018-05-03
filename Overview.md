@@ -1,0 +1,1 @@
+My project will extend a basic filtering tool that is being developed as a part of my final thesis. Currently it is focused on spatio-temporal vector data filtering only. I would like to add support for general spatio-temporal both vector and raster data, as well as other functionalities that will make it easy to handle by every client and make the data publishing more effective.
