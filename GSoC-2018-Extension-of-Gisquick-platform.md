@@ -1,3 +1,20 @@
+* [Introduction](#introduction)
+* [Project information](#project-information)
+    * [Overview](#overview)
+    * [Main goals](#main-goals)
+    * [Proposal](#proposal)
+* [Development](#development)
+    * [Repositories](#repositories)
+* [#Overview Timeline](#overview-timeline)
+* [#Progress Timeline](#progress-timeline)
+
+# Introduction
+
+Name : David Těthal
+Country : Czech republic
+School : Czech technical university in Prague
+Email : davidtethal@gmail.com
+
 # Project information
 
 ### Overview
