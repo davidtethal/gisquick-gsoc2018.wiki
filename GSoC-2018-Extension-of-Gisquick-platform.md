@@ -42,13 +42,28 @@ https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018
 # Overview Timeline
 
 ### Phase 1 (May 14, 2018 - June 15)
+
+##### TASKS
 Review possible raster data filtering ideas. Improve animation for spatio-temporal filter. Animations should respect data discontinuity. changing client filtering tools responsivity in order to satisfy need of all devices (desktop, tablet, mobile phones).
 
+##### DELIVERABLES
+Improvement of current vector layers filter tools functionality. Filtering tool UI will be responsible for the most devices. Came up with strategy for raster layers time filtration. 
+
 ### Phase 2 (June 15, 2018 - July 9)
+
+##### TASKS
 QGIS server changes in order to support Qdate time format. Add support for spatio-temporal raster data. Changing of Gisquick UI for raster data support. QGIS server changes in order to support Qdate time format. review of QGIS server changes and Qdate implementation. Add raster data support into Gisquick plugin
 
+##### DELIVERABLES
+Implementation of raster layer filtration on both Gisquick client and QGIS plugin.
+
 ### Phase 3 (July 13, 2018 - August 6)
+
+###### TASKS
 Add support for filtering multiple raster layers at the same time. Add raster data filter settings for multiple layers similar as vector data. Optionally adding raster support into the current filtering tool. Add possibility for user to create a new layer made of filtered data. Add functionality for simple raster data animations. Submitting code and evaluations
+
+##### DELIVERABLES
+All data filtering tools will be functional for both raster and vector layers.
 
 # Progress Timeline
 
