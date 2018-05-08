@@ -5,8 +5,8 @@
     * [Proposal](#proposal)
 * [Development](#development)
     * [Repositories](#repositories)
-* [#Overview Timeline](#overview-timeline)
-* [#Progress Timeline](#progress-timeline)
+* [Overview Timeline](#overview-timeline)
+* [Progress Timeline](#progress-timeline)
 
 # Introduction
 
