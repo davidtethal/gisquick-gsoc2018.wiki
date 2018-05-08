@@ -12,7 +12,7 @@
 
 * Name : David Těthal
 * Country : Czech republic
-* School : Czech technical university in Prague
+* School : Czech Technical University in Prague
 * Email : davidtethal@gmail.com
 
 # Project information
