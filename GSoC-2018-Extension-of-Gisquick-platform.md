@@ -10,10 +10,10 @@
 
 # Introduction
 
-Name : David Těthal
-Country : Czech republic
-School : Czech technical university in Prague
-Email : davidtethal@gmail.com
+* Name : David Těthal
+* Country : Czech republic
+* School : Czech technical university in Prague
+* Email : davidtethal@gmail.com
 
 # Project information
 
