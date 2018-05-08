@@ -53,83 +53,83 @@ Add support for filtering multiple raster layers at the same time. Add raster da
 # Progress Timeline
 
 ## Community Bonding Period (April 23 - May 14)
-### TO DO
+#### TO DO
 - research QGIS 3 support (currently Gisquick supports QGIS2 only)
 - research Qdate format implementation into QGIS server
 - current features review
 - merge final thesis development into GSoC repositories
-### DONE
+#### DONE
 - make wiki page
 - create development repositories
 
 ## Week 1 (14th May - 20th May)
-### TO DO
+#### TO DO
 - review possible raster data filtering ideas
 - make samples
-### DONE
+#### DONE
 
 ## Week 2 (21st May - 27th May)
-### TO DO
+#### TO DO
 - add simplified query builder for easier data filtering on client side that will extend recent filtering using slider
-### DONE
+#### DONE
 
 ## Week 3 (28th May - 3rd June) 
-### TO DO
+#### TO DO
 - improve animation for spatio-temporal filter
 - animations should respect data discontinuity
-### DONE
+#### DONE
 
 ## Week 4 (4th June - 10th June)
 - extra time in case of delay in extra filtering features implementation part 
-### TO DO
+#### TO DO
 - changing client filtering tools responsivity in order to satisfy need of all devices (desktop, tablet, mobile phones)
-### DONE
+#### DONE
 
 ## Week 5 (11th June - 17th June)
 - first evaluation of vector data filter widgets
-### TO DO
+#### TO DO
 - QGIS server changes in order to support Qdate time format
-### DONE
+#### DONE
 
 ## Week 6 (18th June - 24th June) 
-### TO DO
+#### TO DO
 - add support for spatio-temporal raster data
 - changing of Gisquick UI for raster data support
 - QGIS server changes in order to support Qdate time format
-### DONE
+#### DONE
 
 ## Week 7 (25th June - 1st July)
 - extra time in case of additional QGIS server changes
-### TO DO
-### DONE
+#### TO DO
+#### DONE
 
 ## Week 8 (2nd July - 8th July) 
 - second evaluation
-### TO DO
+#### TO DO
 - review of QGIS server changes and Qdate implementation
 - add raster data support into Gisquick plugin
-### DONE
+#### DONE
 
 ## Week 9 (9th July - 15th July)
-### TO DO
+#### TO DO
 - add support for filtering multiple raster layers at the same time
 - add raster data filter settings for multiple layers similar as vector data
 - optionally adding raster support into the current filtering tool 
-### DONE
+#### DONE
 
 ## Week 10(16th July - 22nd July)
-### TO DO
+#### TO DO
 - add possibility for user to create a new layer made of filtered data
-### DONE
+#### DONE
 
 ## Week 11(23th July –29th July)
-### TO DO
+#### TO DO
 - add functionality for simple raster data animations
-### DONE
+#### DONE
 
 ## Week 12(30th July – 6th Aug)
 - spare week for testing and bug fix
-### TO DO
+#### TO DO
 - submitting code and evaluations
-### DONE
+#### DONE
 
