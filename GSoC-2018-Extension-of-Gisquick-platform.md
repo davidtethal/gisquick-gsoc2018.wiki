@@ -71,11 +71,11 @@ All data filtering tools will be functional for both raster and vector layers.
 #### TASKS
 - research QGIS 3 support (currently Gisquick supports QGIS2 only)
 - research Qdate format implementation into QGIS server
-- current features review
 - merge final thesis development into GSoC repositories
 #### DONE
 - make wiki page
 - create development repositories
+- current features review
 
 ## Week 1 (14th May - 20th May)
 #### TASKS
