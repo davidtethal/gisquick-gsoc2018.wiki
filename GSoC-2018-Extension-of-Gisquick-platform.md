@@ -72,6 +72,7 @@ All data filtering tools will be functional for both raster and vector layers.
 - research QGIS 3 support (currently Gisquick supports QGIS2 only)
 - research Qdate format implementation into QGIS server
 - merge final thesis development into GSoC repositories
+- Gisquick plugin creating zip bug
 #### DONE
 - make wiki page
 - create development repositories
