@@ -69,13 +69,14 @@ All data filtering tools will be functional for both raster and vector layers.
 
 ## Community Bonding Period (April 23 - May 14)
 #### TASKS
-- research Qdate format implementation into QGIS server
 #### DONE
 - merge final thesis development into GSoC repositories
-- Gisquick plugin creating zip check bug report
-- make wiki page
+- Gisquick plugin creating zip check bug report (current state of bug is still in the process)
+- make wiki page 
 - create development repositories
-- current features review
+- current features review (QGIS plugin and web client)
+- get in touch with mentors
+- introduce myself into community and share my project ideas 
 
 ## Week 1 (14th May - 20th May)
 #### TASKS
