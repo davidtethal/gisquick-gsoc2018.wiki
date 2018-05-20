@@ -80,14 +80,16 @@ All data filtering tools will be functional for both raster and vector layers.
 
 ## Week 1 (14th May - 20th May)
 #### TASKS
+- research QGIS 3 support (currently Gisquick supports QGIS2 only)
+#### DOING
 - review possible raster data filtering ideas
 - change of data validation process in QGIS plugin
-- research QGIS 3 support (currently Gisquick supports QGIS2 only)
 #### DONE
 
 ## Week 2 (21st May - 27th May)
 #### TASKS
 - add simplified query builder for easier data filtering on client side that will extend recent filtering using slider
+- change of data validation process in QGIS plugin
 #### DONE
 
 ## Week 3 (28th May - 3rd June) 
