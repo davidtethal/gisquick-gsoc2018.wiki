@@ -90,6 +90,7 @@ All data filtering tools will be functional for both raster and vector layers.
 #### TASKS
 - add simplified query builder for easier data filtering on client side that will extend recent filtering using slider
 - change of data validation process in QGIS plugin
+- create Docker container for Gisquick client
 #### DONE
 
 ## Week 3 (28th May - 3rd June) 
