@@ -93,10 +93,10 @@ All data filtering tools will be functional for both raster and vector layers.
 #### DOING
 - change of data validation process in QGIS plugin
   - validation report
-  - create of unix time attribute if needed
 #### DONE
 - change of data validation process in QGIS plugin
   - validation of first map feature
+  - create of unix time attribute if needed
 
 ## Week 3 (28th May - 3rd June) 
 #### TASKS
