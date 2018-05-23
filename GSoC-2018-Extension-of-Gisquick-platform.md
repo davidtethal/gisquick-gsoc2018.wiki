@@ -90,15 +90,16 @@ All data filtering tools will be functional for both raster and vector layers.
 #### TASKS
 - add simplified query builder for easier data filtering on client side that will extend recent filtering using slider
 #### DOING
-- create Docker container for Gisquick client
-  - get familiar with Docker
 - change of data validation process in QGIS plugin
   - validation report
 #### DONE
 - change of data validation process in QGIS plugin
   - validation of first map feature
   - create of unix time attribute if needed
-
+- create Docker container for Gisquick client
+  - get familiar with Docker
+  - create vue-client dockerfile
+  - modify docker-dompode-dev.yml
 ## Week 3 (28th May - 3rd June) 
 #### TASKS
 - improve animation for spatio-temporal filter
