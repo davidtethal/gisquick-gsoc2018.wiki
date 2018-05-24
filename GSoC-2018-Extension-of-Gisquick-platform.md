@@ -90,11 +90,11 @@ All data filtering tools will be functional for both raster and vector layers.
 #### TASKS
 - add simplified query builder for easier data filtering on client side that will extend recent filtering using slider
 #### DOING
-- toggle time layer settings visibility checkbox
-  - toggle visibility
+- layers tab, layers list bug
 #### DONE
 - toggle time layer settings visibility checkbox 
   - create checkbox ui
+  - toggle visibility
 - change of data validation process in QGIS plugin
   - validation of first map feature
   - create of unix time attribute if needed
