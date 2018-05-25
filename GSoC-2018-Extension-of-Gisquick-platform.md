@@ -92,6 +92,7 @@ All data filtering tools will be functional for both raster and vector layers.
 #### DOING
 #### DONE
 - layers list combobox bug
+  - height of the combobox (and whole row) is changing after change of its data (growing/shrinking)
 - toggle time layer settings visibility checkbox 
   - create checkbox ui
   - toggle visibility
