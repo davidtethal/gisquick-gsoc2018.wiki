@@ -88,10 +88,8 @@ All data filtering tools will be functional for both raster and vector layers.
 
 ## Week 2 (21st May - 27th May)
 #### TASKS
-- add simplified query builder for easier data filtering on client side that will extend recent filtering using slider
+- add simplified query builder for easier data filtering on client side that will extend recent filtering using slider [CANCELED]
 #### DOING
-- change of data validation process in QGIS plugin
-  - set signal on time attribute change
 #### DONE
 - layers list combobox bug
 - toggle time layer settings visibility checkbox 
@@ -101,6 +99,7 @@ All data filtering tools will be functional for both raster and vector layers.
   - validation of first map feature
   - create of unix time attribute if needed
   - validation statistics report
+  - set instant validation on time attribute change
 - create Docker container for Gisquick client
   - get familiar with Docker
   - create vue-client dockerfile
