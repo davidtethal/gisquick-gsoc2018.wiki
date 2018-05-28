@@ -109,11 +109,12 @@ All data filtering tools will be functional for both raster and vector layers.
 ## Week 3 (28th May - 3rd June) 
 #### TASKS
 - add 'select all attributes' into attributes checkbox
-- fix docker bug  
 - improve animation for spatio-temporal filter
   - add data time step settings
   - add animation speed settings
 - animations should respect data discontinuity
+#### DOING
+- fix docker bug  
 #### DONE
 
 ## Week 4 (4th June - 10th June)
