@@ -116,8 +116,12 @@ All data filtering tools will be functional for both raster and vector layers.
 #### DOING
 - fix docker bug
 - change validation process in Gisquick plugin
-  - create "check all data" checkbox 
+  - change time parameters computation
 #### DONE
+- change validation process in Gisquick plugin
+  - create "check all data" checkbox 
+  - validate all time layer features data depending on the checkbox
+  - change validation logic
 
 ## Week 4 (4th June - 10th June)
 - extra time in case of delay in extra filtering features implementation part 
