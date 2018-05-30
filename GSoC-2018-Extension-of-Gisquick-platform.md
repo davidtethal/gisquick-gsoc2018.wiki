@@ -114,7 +114,7 @@ All data filtering tools will be functional for both raster and vector layers.
   - add animation speed settings
 - animations should respect data discontinuity
 #### DOING
-- fix docker bug [issue](https://github.com/davidtethal/gisquick-gsoc2018/issues/2)
+- fix docker [bug](https://github.com/davidtethal/gisquick-gsoc2018/issues/2)
 - change validation process in Gisquick plugin
   - change time parameters computation
 #### DONE
