@@ -122,6 +122,7 @@ All data filtering tools will be functional for both raster and vector layers.
   - create "check all data" checkbox 
   - validate all time layer features data depending on the checkbox
   - change validation logic
+  - warning/error messages
 
 ## Week 4 (4th June - 10th June)
 - extra time in case of delay in extra filtering features implementation part 
