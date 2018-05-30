@@ -108,7 +108,7 @@ All data filtering tools will be functional for both raster and vector layers.
 
 ## Week 3 (28th May - 3rd June) 
 #### TASKS
-- remove attribute checkbox from 'select all layers' selection
+- remove attribute combobox after 'select all layers' selection
 - improve animation for spatio-temporal filter
   - add data time step settings
   - add animation speed settings
