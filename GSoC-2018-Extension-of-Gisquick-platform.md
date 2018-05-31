@@ -110,10 +110,10 @@ All data filtering tools will be functional for both raster and vector layers.
 #### TASKS
 - improve animation for spatio-temporal filter
   - add data time step settings
-  - add animation speed settings
 - animations should respect data discontinuity
 #### DOING
-- remove attribute combobox after 'select all layers' selection
+- improve animation for spatio-temporal filter
+  - add animation speed settings
 #### DONE
 - change validation process in Gisquick plugin
   - create "check all data" checkbox 
@@ -122,6 +122,7 @@ All data filtering tools will be functional for both raster and vector layers.
   - warning/error messages
   - change time parameters computation
 - fix docker [bug](https://github.com/davidtethal/gisquick-gsoc2018/issues/2)
+- remove attribute combobox after 'select all layers' selection
 
 ## Week 4 (4th June - 10th June)
 - extra time in case of delay in extra filtering features implementation part 
