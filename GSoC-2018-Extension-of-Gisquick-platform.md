@@ -108,14 +108,14 @@ All data filtering tools will be functional for both raster and vector layers.
 
 ## Week 3 (28th May - 3rd June) 
 #### TASKS
-- improve animation for spatio-temporal filter
-  - add data time step settings
-- animations should respect data discontinuity
+- animations should respect data discontinuity [CANCELED]
 #### DOING
 - improve animation for spatio-temporal filter
+  - add data time step settings
   - create animation settings block
-  - add animation speed settings
 #### DONE
+- improve animation for spatio-temporal filter
+  - add animation speed settings
 - change validation process in Gisquick plugin
   - create "check all data" checkbox 
   - validate all time layer features data depending on the checkbox
