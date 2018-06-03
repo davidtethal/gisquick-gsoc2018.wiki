@@ -124,6 +124,7 @@ All data filtering tools will be functional for both raster and vector layers.
   - change time parameters computation
 - fix docker [bug](https://github.com/davidtethal/gisquick-gsoc2018/issues/2)
 - remove attribute combobox after 'select all layers' selection
+- fix double range Mozilla slider [bug](https://github.com/davidtethal/gisquick-gsoc2018/issues/4)
 
 ## Week 4 (4th June - 10th June)
 - extra time in case of delay in extra filtering features implementation part 
