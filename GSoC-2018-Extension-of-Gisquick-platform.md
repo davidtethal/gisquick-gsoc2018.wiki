@@ -129,7 +129,12 @@ All data filtering tools will be functional for both raster and vector layers.
 ## Week 4 (4th June - 10th June)
 - extra time in case of delay in extra filtering features implementation part 
 #### TASKS
-- changing client filtering tools responsivity in order to satisfy need of all devices (desktop, tablet, mobile phones)
+- change client filtering tools responsivity in order to satisfy need of all devices (desktop, tablet, mobile phones)
+- changing client filtering tools UI
+#### DOING
+- improve animation for spatio-temporal filter
+  - add data time step settings
+  - create animation settings block
 #### DONE
 
 ## Week 5 (11th June - 17th June)
