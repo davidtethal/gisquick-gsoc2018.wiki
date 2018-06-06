@@ -131,13 +131,13 @@ All data filtering tools will be functional for both raster and vector layers.
 #### TASKS
 - change client filtering tools responsivity in order to satisfy need of all devices (desktop, tablet, mobile phones)
 #### DOING
-- fix animation slider [bug](https://github.com/davidtethal/gisquick-gsoc2018/issues/5)
 - create and deploy demonstration project
 - code cleanup
-- changing client filtering tools UI
 - improve animation for spatio-temporal filter
   - create animation settings block
 #### DONE
+- fix animation slider [bug](https://github.com/davidtethal/gisquick-gsoc2018/issues/5)
+- changing client filtering tools UI
 - improve animation for spatio-temporal filter
   - create animation settings block
 
