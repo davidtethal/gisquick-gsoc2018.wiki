@@ -133,13 +133,13 @@ All data filtering tools will be functional for both raster and vector layers.
 #### DOING
 - create and deploy demonstration project
 - code cleanup
-- improve animation for spatio-temporal filter
-  - create animation settings block
 #### DONE
 - fix animation slider [bug](https://github.com/davidtethal/gisquick-gsoc2018/issues/5)
 - changing client filtering tools UI
 - improve animation for spatio-temporal filter
   - create animation settings block
+  - add switch for fixing the interval while it's dragged
+  - add data time step settings
 
 ## Week 5 (11th June - 17th June)
 - first evaluation of vector data filter widgets
