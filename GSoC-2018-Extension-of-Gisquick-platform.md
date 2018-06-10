@@ -129,17 +129,17 @@ All data filtering tools will be functional for both raster and vector layers.
 ## Week 4 (4th June - 10th June)
 - extra time in case of delay in extra filtering features implementation part 
 #### TASKS
-- change client filtering tools responsivity in order to satisfy need of all devices (desktop, tablet, mobile phones)
+- change client filtering tools responsivity in order to satisfy need of all devices (desktop, tablet, mobile phones) [CANCELED]
 #### DOING
-- create and deploy demonstration project
-- code cleanup
 #### DONE
 - fix animation slider [bug](https://github.com/davidtethal/gisquick-gsoc2018/issues/5)
 - changing client filtering tools UI
+- code cleanup
 - improve animation for spatio-temporal filter
   - create animation settings block
   - add switch for fixing the interval while it's dragged
   - add data time step settings
+- create and deploy demonstration project
 
 ## Week 5 (11th June - 17th June)
 - first evaluation of vector data filter widgets
