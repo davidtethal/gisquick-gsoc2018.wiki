@@ -145,6 +145,8 @@ All data filtering tools will be functional for both raster and vector layers.
 - first evaluation of vector data filter widgets
 #### TASKS
 - QGIS server changes in order to support Qdate time format
+#### DOING
+- Qisquick plugin integration for QGIS 3
 #### DONE
 
 ## Week 6 (18th June - 24th June) 
