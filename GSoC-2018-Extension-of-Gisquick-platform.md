@@ -147,7 +147,14 @@ All data filtering tools will be functional for both raster and vector layers.
 - QGIS server changes in order to support Qdate time format
 #### DOING
 - Qisquick plugin integration for QGIS 3
+  - updating code
 #### DONE
+- Qisquick plugin integration for QGIS 3
+  - install QGIS 3
+  - create new branch [api-v2](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/tree/api-v2) containing old version
+  - fix * imports
+  - Python 2 to Python 3 and PyQt4 to PyQt5 using [qgos2to3](https://github.com/opengisch/qgis2to3)
+  - change resources to PyQt5 using [pyrcc5](http://pyqt.sourceforge.net/Docs/PyQt5/resources.html)
 
 ## Week 6 (18th June - 24th June) 
 #### TASKS
