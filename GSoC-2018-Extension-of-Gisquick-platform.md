@@ -161,7 +161,12 @@ All data filtering tools will be functional for both raster and vector layers.
 - add support for spatio-temporal raster data
 - changing of Gisquick UI for raster data support
 - QGIS server changes in order to support Qdate time format
+#### DOING
+- Qisquick plugin integration for QGIS 3
+  - updating code
 #### DONE
+- Qisquick plugin integration for QGIS 3
+  - time layer validation process
 
 ## Week 7 (25th June - 1st July)
 - extra time in case of additional QGIS server changes
