@@ -162,6 +162,7 @@ All data filtering tools will be functional for both raster and vector layers.
 - changing of Gisquick UI for raster data support
 - QGIS server changes in order to support Qdate time format
 #### DOING
+- time layers publication [bug](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/3)
 - Qisquick plugin integration for QGIS 3
   - updating code
 #### DONE
@@ -172,6 +173,7 @@ All data filtering tools will be functional for both raster and vector layers.
 - extra time in case of additional QGIS server changes
 #### TASKS
 #### DONE
+- time layers publication [bug](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/3)
 
 ## Week 8 (2nd July - 8th July) 
 - second evaluation
