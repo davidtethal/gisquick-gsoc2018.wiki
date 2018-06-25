@@ -172,6 +172,10 @@ All data filtering tools will be functional for both raster and vector layers.
 ## Week 7 (25th June - 1st July)
 - extra time in case of additional QGIS server changes
 #### TASKS
+#### DOING
+- Qisquick plugin integration for QGIS 3
+  - updating code
+  - get [composer templates](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/4) from current project
 #### DONE
 - time layers publication [bug](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/3)
 
