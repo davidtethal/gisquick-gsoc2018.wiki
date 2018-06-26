@@ -174,7 +174,7 @@ All data filtering tools will be functional for both raster and vector layers.
 #### TASKS
 #### DOING
 - Qisquick plugin integration for QGIS 3
-  - updating code
+  - updating code (replace composer related methods with the new layouts engine)
   - get [composer templates](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/4) from current project
 #### DONE
 - time layers publication [bug](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/3)
