@@ -173,8 +173,12 @@ All data filtering tools will be functional for both raster and vector layers.
 - extra time in case of additional QGIS server changes
 #### TASKS
 #### DOING
-- QGIS 3 server implementation 
+- QGIS 3 server implementation
+  - run lighttpd server locally
 #### DONE
+- QGIS 3 server implementation
+  - search possible solutions
+  - build QGIS 3 locally
 - Qisquick plugin integration for QGIS 3
   - updating code (replace composer related methods with the new layouts engine)
   - get [composer templates](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/4) from current project 
