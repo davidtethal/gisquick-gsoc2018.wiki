@@ -194,6 +194,7 @@ All data filtering tools will be functional for both raster and vector layers.
 - QGIS support for Qdate time format
   - discuss possible solutions with mentors, problem [here](https://github.com/davidtethal/gisquick-gsoc2018/wiki/QDate-support-for-QGIS3-WMS-Filter-parameter)
 #### DONE
+- Remove time filter tool when there are no time layers [enhancement](https://github.com/davidtethal/gisquick-gsoc2018/issues/9)
 - [bug](https://github.com/davidtethal/gisquick-gsoc2018/issues/8) fix
 - QGIS 3 server implementation
   - run published project
