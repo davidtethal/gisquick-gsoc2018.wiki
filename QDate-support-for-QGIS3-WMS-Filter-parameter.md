@@ -8,3 +8,5 @@ Solution of this problem should find a way how to use attributes containing QDat
 
 ## Solutions
 - Add WMS Time support in QGIS server [here](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/110)
+- Allow using cast() function true URL
+- Integrate date comparison in OQG SQL as mentioned [here](https://trac.osgeo.org/gdal/ticket/5507)
