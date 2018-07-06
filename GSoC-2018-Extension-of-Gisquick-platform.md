@@ -191,7 +191,7 @@ All data filtering tools will be functional for both raster and vector layers.
 - review of QGIS server changes and Qdate implementation
 #### DOING
 - add raster data support into Gisquick plugin [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/10)
-  - deploy sample project
+  - create docker image and deploy sample project
 #### DONE
 - QGIS support for Qdate time format
   - discuss possible solutions with mentors, problem [here](https://github.com/davidtethal/gisquick-gsoc2018/wiki/QDate-support-for-QGIS3-WMS-Filter-parameter)
