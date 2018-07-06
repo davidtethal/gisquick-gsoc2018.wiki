@@ -202,7 +202,7 @@ All data filtering tools will be functional for both raster and vector layers.
 - Remove time filter tool when there are no time layers [enhancement](https://github.com/davidtethal/gisquick-gsoc2018/issues/9)
 - [bug](https://github.com/davidtethal/gisquick-gsoc2018/issues/8) fix
 - QGIS 3 server implementation
-  - run published project
+  - test of published project
 
 ## Week 9 (9th July - 15th July)
 #### TASKS
