@@ -213,8 +213,7 @@ All data filtering tools will be functional for both raster and vector layers.
 #### DOING
 - bug fix
   - remove duplicity in the code [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/11)
-  - add time tool icon [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/12) 
-  - publication of empty group in Gisquick plugin [here](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/5)
+  - add time tool icon [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/12)
 - add raster data support into Gisquick client [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/10)
   - raster layer selection settings 
 - add raster data support into Gisquick plugin
