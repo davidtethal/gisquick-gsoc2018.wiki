@@ -220,6 +220,8 @@ All data filtering tools will be functional for both raster and vector layers.
 - add raster data support into Gisquick plugin
   - create raster time layers UI
 #### DONE
+- bug fix
+  - publication of empty group in Gisquick plugin [here](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/5)
 
 ## Week 10(16th July - 22nd July)
 #### TASKS
