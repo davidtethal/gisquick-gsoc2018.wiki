@@ -190,12 +190,12 @@ All data filtering tools will be functional for both raster and vector layers.
 #### TASKS
 - review of QGIS server changes and Qdate implementation
 #### DOING
-- add raster data support into Gisquick plugin [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/10)
+- add raster data support into Gisquick client [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/10)
   - raster layer selection settings 
 #### DONE
 - QGIS support for Qdate time format
   - discuss possible solutions with mentors, problem [here](https://github.com/davidtethal/gisquick-gsoc2018/wiki/QDate-support-for-QGIS3-WMS-Filter-parameter)
-- add raster data support into Gisquick plugin [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/10)
+- add raster data support into Gisquick client [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/10)
   - create sample project with raster data
   - came up with concept of raster data selection
   - proof of concept using mock-up data
@@ -209,8 +209,16 @@ All data filtering tools will be functional for both raster and vector layers.
 ## Week 9 (9th July - 15th July)
 #### TASKS
 - add support for filtering multiple raster layers at the same time
-- add raster data filter settings for multiple layers similar as vector data
-- optionally adding raster support into the current filtering tool 
+- add raster layers selection settings for multiple layers similar as vector data
+#### DOING
+- bug fix
+  - remove duplicity in the code [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/11)
+  - add time tool icon [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/12) 
+  - publication of empty group in Gisquick plugin [here](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/5)
+- add raster data support into Gisquick client [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/10)
+  - raster layer selection settings 
+- add raster data support into Gisquick plugin
+  - create raster time layers UI
 #### DONE
 
 ## Week 10(16th July - 22nd July)
