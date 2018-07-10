@@ -216,11 +216,14 @@ All data filtering tools will be functional for both raster and vector layers.
   - add time tool icon [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/12)
 - add raster data support into Gisquick client [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/10)
   - raster layer selection settings 
-- add raster data support into Gisquick plugin
-  - create raster time layers UI
+- add raster data support into Gisquick plugin [here](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/6)
+  - create modal dialog depending on combobox selection
+  - add time input for raster layers within raster group 
 #### DONE
 - bug fix
   - publication of empty group in Gisquick plugin [here](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/5)
+- add raster data support into Gisquick plugin [here](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/6)
+  - add combobox for raster layer groups
 
 ## Week 10(16th July - 22nd July)
 #### TASKS
