@@ -243,7 +243,7 @@ All data filtering tools will be functional for both raster and vector layers.
   - add advanced settings for raster layers
 #### DONE
 - add raster data support into Gisquick plugin [here](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/6)
-  - set date for raster layer by interval
+  - set date for raster layer by name
 
 ## Week 11(23th July –29th July)
 #### TASKS
