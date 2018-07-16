@@ -234,7 +234,6 @@ All data filtering tools will be functional for both raster and vector layers.
 - add possibility for user to create a new layer made of filtered data
 #### DOING
 - add raster data support into Gisquick plugin [here](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/6)
-  - remove time inputs if no option is selected
   - save raster settings into metadata file
 - bug fix
   - remove duplicity in the code [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/11)
@@ -245,6 +244,7 @@ All data filtering tools will be functional for both raster and vector layers.
 - add raster data support into Gisquick plugin [here](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/6)
   - set date for raster layer by name
   - fix step in interval settings
+  - remove time inputs if no option is selected
 
 ## Week 11(23th July –29th July)
 #### TASKS
