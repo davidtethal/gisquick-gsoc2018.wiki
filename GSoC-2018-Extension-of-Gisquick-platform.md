@@ -235,9 +235,10 @@ All data filtering tools will be functional for both raster and vector layers.
 #### DOING
 - add raster data support into Gisquick plugin [here](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/6)
   - save raster settings into metadata file
-- bug fix
+- bug and enhancements
   - remove duplicity in the code [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/11)
   - add time tool icon [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/12)
+  - toggle visibility of output date mask combobox [here](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/7) 
 - add raster data support into Gisquick client [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/10)
   - add advanced settings for raster layers
 #### DONE
