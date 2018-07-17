@@ -247,6 +247,7 @@ All data filtering tools will be functional for both raster and vector layers.
   - fix step in interval settings
   - remove time inputs if no option is selected
   - save raster settings into metadata file
+  - add raster output date-time mask into metadata file
 - bugs and enhancements
   - toggle visibility of output date mask combobox [here](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/7) 
 
