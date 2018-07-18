@@ -232,9 +232,10 @@ All data filtering tools will be functional for both raster and vector layers.
 ## Week 10(16th July - 22nd July)
 #### TASKS
 - add possibility for user to create a new layer made of filtered data
-#### DOING
 - bugs and enhancements
   - remove duplicity in the code [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/11)
+#### DOING
+- bugs and enhancements
   - add time tool icon [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/12)
 - add raster data support into Gisquick client [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/10)
   - add advanced settings for raster layers
