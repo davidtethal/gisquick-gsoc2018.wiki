@@ -251,6 +251,7 @@ All data filtering tools will be functional for both raster and vector layers.
   - toggle visibility of output date mask combobox [here](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues/7)
 - add raster data support into Gisquick client [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/10)
   - fix opacity settings (does not work with multiple layers)
+- update sample project [here](http://geo102.fsv.cvut.cz:8001/?PROJECT=demo/street)
 
 ## Week 11(23th July –29th July)
 #### TASKS
