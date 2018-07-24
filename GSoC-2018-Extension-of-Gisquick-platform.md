@@ -255,8 +255,14 @@ All data filtering tools will be functional for both raster and vector layers.
 
 ## Week 11(23th July –29th July)
 #### TASKS
-- add functionality for simple raster data animations
+- add functionality for simple raster data animations [finished within week 10]
+- implement vuetify double range slider
+#### DOING
+- client code refactoring
+  - split current code into components
 #### DONE
+- client code refactoring
+  - create new working branch [here](https://github.com/davidtethal/gisquick-gsoc2018/tree/vue-client-time-refactor)
 
 ## Week 12(30th July – 6th Aug)
 - spare week for testing and bug fix
