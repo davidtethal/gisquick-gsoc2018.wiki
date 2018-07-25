@@ -256,7 +256,6 @@ All data filtering tools will be functional for both raster and vector layers.
 ## Week 11(23th July –29th July)
 #### TASKS
 - add functionality for simple raster data animations [finished within week 10]
-- implement vuetify double range slider
 #### DOING
 - client code refactoring
   - split current code into components
