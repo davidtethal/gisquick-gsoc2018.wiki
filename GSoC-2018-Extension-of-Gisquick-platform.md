@@ -270,8 +270,9 @@ All data filtering tools will be functional for both raster and vector layers.
 #### TASKS
 - submitting code and evaluations
 #### DOING
-- client code refactoring
+- client code refactoring [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/13)
   - remove code duplicity
+add icon into spatio-temporal tool in Gisquick client toolbox [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/12)
 #### DONE
-- client code refactoring
+- client code refactoring [here](https://github.com/davidtethal/gisquick-gsoc2018/issues/13)
   - split current code into components
