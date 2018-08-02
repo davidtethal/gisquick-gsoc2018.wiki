@@ -259,14 +259,19 @@ All data filtering tools will be functional for both raster and vector layers.
 #### DOING
 - client code refactoring
   - split current code into components
-- implement vuetify double range slider
-  - update working repo from remote Gisquick repo for vuetify 1.1.6 use
 #### DONE
 - client code refactoring
   - create new working branch [here](https://github.com/davidtethal/gisquick-gsoc2018/tree/vue-client-time-refactor)
+- implement vuetify double range slider
+  - update working repository from remote Gisquick repository for vuetify 1.1.6
 
 ## Week 12(30th July – 6th Aug)
 - spare week for testing and bug fix
 #### TASKS
 - submitting code and evaluations
+#### DOING
+- client code refactoring
+  - remove code duplicity
 #### DONE
+- client code refactoring
+  - split current code into components
