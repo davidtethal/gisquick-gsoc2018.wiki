@@ -38,6 +38,12 @@ After discussion with my mentors we agreed on future cooperation on Gisquick map
 
 Development on the time tool on web client and plugin for QGIS will still continue, but there will not be new features. Development will consist mostly testing and fix of bugs. 
 
+# Demo applications
+
+Links mentioned in this section may not be active in the future.
+-  [Demo project with raster layers](http://geo102.fsv.cvut.cz:8001/?PROJECT=demo/street) 
+-  [Demo project with vector layers](http://geo102.fsv.cvut.cz:8001/?PROJECT=praha/praha-parcely) 
+
 # Permanent links
 
 ### Working repositories 
