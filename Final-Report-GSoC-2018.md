@@ -38,11 +38,11 @@ After discussion with my mentors we agreed on future cooperation on Gisquick map
 
 Development on the time tool on web client and plugin for QGIS will still continue, but there will not be new features. Development will consist mostly testing and fix of bugs. 
 
-# Demo applications
+# Sample projects
 
 Links mentioned in this section may not be active in the future.
--  [Demo project with raster layers](http://geo102.fsv.cvut.cz:8001/?PROJECT=demo/street) 
--  [Demo project with vector layers](http://geo102.fsv.cvut.cz:8001/?PROJECT=praha/praha-parcely) 
+-  [Sample project with raster layers](http://geo102.fsv.cvut.cz:8001/?PROJECT=demo/street). Project contains raster layers containing thermal photos of Jockey's Ridge State Park in Virginia 
+-  [Sample project with vector layers](http://geo102.fsv.cvut.cz:8001/?PROJECT=praha/praha-parcely). Project contains Prague districts with parcels selected by their date of change in cadastre 
 
 # Permanent links
 
@@ -53,7 +53,3 @@ Links mentioned in this section may not be active in the future.
 ### Commit history 
  - [Gisquick plugin for QGIS](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/commits/master)
  - [Gisquick web client](https://github.com/davidtethal/gisquick-gsoc2018/commits/vue-client)
-
-### Issues history 
- - [Gisquick plugin for QGIS](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues?q=is%3Aissue+author%3Adavidtethal+is%3Aclosed)
- - [Gisquick web client](https://github.com/davidtethal/gisquick-gsoc2018/issues?q=is%3Aissue+is%3Aclosed)
