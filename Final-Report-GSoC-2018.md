@@ -34,9 +34,9 @@ There were also many bugs fixed and small changes made. They are not included in
 
 # Gisquick spatio-temporal support after GSoC 2018
 
-After discussion with my mentors we agreed on future cooperation on Gisquick map platform. Development that was made during GSoC 2018 will be merged into master branch and tested together with other tools that are being migrated from angular into vue framework at the time. Once both QGIS plugin and web client will be merged, the [official documentation](http://gisquick.readthedocs.io/en/latest/) will be extended by new time tool functionality.
+After discussion with my mentors we agreed on future cooperation on Gisquick map platform. Development that was made during GSoC 2018 will be merged into official Gisquick repository for [Gisquick client](https://github.com/gislab-npo/gisquick/tree/vue-client) and [Gisquick plugin for QGIS](https://github.com/gislab-npo/gisquick-qgis-plugin). After that time tool will be tested together with other tools that are being migrated from Angular into Vue framework at the time. Once both QGIS plugin and web client will be merged, the [official documentation](http://gisquick.readthedocs.io/en/latest/) will be extended by new time tool functionality.
 
-Development on the time tool on web client and plugin for QGIS will still continue, but there will not be new features. Development will consist mostly testing and fix of bugs. 
+Development on the time tool on web client and plugin for QGIS will continue in the future, but there will not be new features. Development will consist mostly testing and fix of bugs. 
 
 # Sample projects
 
