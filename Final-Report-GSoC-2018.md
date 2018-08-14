@@ -31,3 +31,10 @@ As mentioned before all the work done within this project might be split into tw
  - plugin was extended by options that allows user easily define all the variables needed for raster filtration on web client. Raster layers does not contain time data by default, that is why it has to be set during publication process. Gisquick plugin offers three possibilities. Manual, interval time definition for each raster layer or time definition from layer name.  
 
 There was also many bugs fixed and small changes made. This are not included in general overview but all changes and corresponding commits may be tracked using issues or [official timeline](https://github.com/davidtethal/gisquick-gsoc2018/wiki/GSoC-2018-Extension-of-Gisquick-platform) 
+
+# Gisquick spatio-temporal support after GSoC 2018
+
+After discussion with my mentors we agreed on future cooperation on Gisquick map platform. Development that was made during GSoC 2018 will be merged into master branch and tested together with other tools that are being migrated from angular into vue framework at the time.
+
+Development on the time tool on web client and plugin for QGIS will still continue, but there will not be new features. Development will consist mostly testing and fix of bugs. 
+
