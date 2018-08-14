@@ -11,3 +11,15 @@ Another important part of this project was focused on Gisquick plugin for QGIS. 
 There was already simple tool implemented in Gisquick before the work on GSoC 2018 begun. It was made during my final thesis mostly as a proof of concept focused only on vector filtration without many functions or design that corresponded to other platform components. Web client offered double range slider and time pickers and animation button. It allowed used to filter data by exact range and make simple animation without any settings.
 
 Setting of time layers in Gisquick plugin for QGIS had just two basic functions. There were two como-boxes for each vector layer. First one defined layer attribute that contained time values. Second was used for setting of time format that displayed data in web client. Once time layers were set, other needed parameters were computed but in case of error user would not notice that any error occurred and what was a reason. 
+
+# What this project brought to the Gisquick
+
+As mentioned before all the work done within this project might be split into two independent parts. Gisquick web client and Gisquick plugin for QGIS.
+
+### Web client:
+ - general settings was made. It allows user to edit animation speed, animation time step and cumulative mode. This may be used for displaying different kinds of data in different modes. Settings also change behavior of double range slider and whole time tool. Using that filtered results might be kept in the map even when another tool is used.
+ - option of filtering all layers with different attributes. This may be activated only if  option of 'select all visible vector layers' is selected.
+- double range slider was replaced by slider used in Vuetify material components framework. There was not double range slider available in Vuetify components at the time of creating proof of concept.
+- whole new component that contains interface for raster data filtering was made. It has same design as vector one but functionality is different. There is not double range slider and settings provides different options.
+- all the code that was related to time tool was refactored in separate [branch](https://github.com/davidtethal/gisquick-gsoc2018/tree/vue-client-time-refactor). Solutions implemented before refactoring did not have any common data structure or concept. The main reason was that no-one know how should it look and what exact functionality it should have. That is why my development was always consulted with my mentor and main developer in the same person. Code refactoring also removed many duplicity and split one giant component into various of small one that will make future development easier and code more readable.             
+- deployment into docker images was made in the beginning of GSoC 2018. This images were kept updated and running instance in server provided by my university was made. This allowed everyone to see the actual state of web client without need of any extra effort. Demo project contains two demos with [raster](http://geo102.fsv.cvut.cz:8001/?PROJECT=demo/street) and [vector](http://geo102.fsv.cvut.cz:8001/?PROJECT=praha/praha-parcely) layers. 
