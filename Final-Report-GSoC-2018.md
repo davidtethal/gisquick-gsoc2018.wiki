@@ -56,3 +56,7 @@ Links mentioned in this section may not be active in the future.
 ### Commit history 
  - [Gisquick plugin for QGIS](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/commits/master)
  - [Gisquick web client](https://github.com/davidtethal/gisquick-gsoc2018/commits/vue-client)
+
+### Issues history 
+ - [Gisquick plugin for QGIS](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues?q=is%3Aissue+is%3Aclosed)
+ - [Gisquick web client](https://github.com/davidtethal/gisquick-gsoc2018/issues?q=is%3Aissue+is%3Aclosed)
