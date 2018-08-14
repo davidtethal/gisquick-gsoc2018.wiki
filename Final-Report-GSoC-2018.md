@@ -38,3 +38,16 @@ After discussion with my mentors we agreed on future cooperation on Gisquick map
 
 Development on the time tool on web client and plugin for QGIS will still continue, but there will not be new features. Development will consist mostly testing and fix of bugs. 
 
+# Permanent links
+
+### Working repositories 
+ - [Gisquick plugin for QGIS](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018)
+ - [Gisquick web client](https://github.com/davidtethal/gisquick-gsoc2018/tree/vue-client)
+
+### Commit history 
+ - [Gisquick plugin for QGIS](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/commits/master)
+ - [Gisquick web client](https://github.com/davidtethal/gisquick-gsoc2018/commits/vue-client)
+
+### Issues history 
+ - [Gisquick plugin for QGIS](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018/issues?q=is%3Aissue+author%3Adavidtethal+is%3Aclosed)
+ - [Gisquick web client](https://github.com/davidtethal/gisquick-gsoc2018/issues?q=is%3Aissue+is%3Aclosed)
