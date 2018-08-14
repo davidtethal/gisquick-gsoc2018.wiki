@@ -46,6 +46,9 @@ Links mentioned in this section may not be active in the future.
 
 # Permanent links
 
+### Project timeline
+ - [timeline](https://github.com/davidtethal/gisquick-gsoc2018/wiki/GSoC-2018-Extension-of-Gisquick-platform) 
+
 ### Working repositories 
  - [Gisquick plugin for QGIS](https://github.com/davidtethal/gisquick-qgis-plugin-gsoc2018)
  - [Gisquick web client](https://github.com/davidtethal/gisquick-gsoc2018/tree/vue-client)
